@@ -1,53 +1,53 @@
 # Onde
 
-**Onde est une application Android pour écouter et explorer ta bibliothèque Spotify.** Elle associe une interface native rapide à la lecture Spotify, aux podcasts, aux paroles, aux clips et aux fichiers locaux.
+**Onde is an Android app to listen to and explore your Spotify library.** It pairs a fast native interface with Spotify playback, podcasts, lyrics, videos and local files.
 
-[![Dernière version](https://img.shields.io/github/v/release/Guspidor/Onde?label=version)](https://github.com/Guspidor/Onde/releases/latest)
+[![Latest version](https://img.shields.io/github/v/release/Guspidor/Onde?label=version)](https://github.com/Guspidor/Onde/releases/latest)
 
-## Télécharger
+## Download
 
-[⬇ Télécharger la dernière version Android](https://github.com/Guspidor/Onde/releases/latest)
+[⬇ Download the latest Android version](https://github.com/Guspidor/Onde/releases/latest)
 
-Dans la page de la version, télécharge le fichier `onde-<version>.apk`, puis installe-le sur ton téléphone (Android 10 ou plus récent).
+On the release page, download `onde-<version>.apk`, then install it on your phone (Android 10 or newer).
 
-## Ce que fait Onde
+## What Onde does
 
-### Musique et découverte
+### Music and discovery
 
-- Accueil personnalisé avec ton compte Spotify : raccourcis, carrousels de recommandations, « Conçu pour toi », « Plus du genre de… », radios et émissions.
-- Recherche de titres, artistes, albums, playlists et podcasts.
-- Pages d'artistes, d'albums et de playlists : discographie, titres populaires, nouveautés.
-- Lecture à la demande, lecture aléatoire, répétition, file d'attente et fondu enchaîné.
+- Personal home screen with your Spotify account: shortcuts, recommendation carousels, "Made for you", "More like…", radios and shows.
+- Search for songs, artists, albums, playlists and podcasts.
+- Artist, album and playlist pages: discography, popular tracks, new releases.
+- On-demand playback, shuffle, repeat, queue and crossfade.
 
 ### Podcasts
 
-- Onglet Podcasts avec les sélections de Spotify : émissions à tester, épisodes à essayer, podcasts vidéo et sélections thématiques.
-- Lecteur dédié : vitesse de lecture (y compris la vitesse par défaut), saut de 15 secondes, reprise à l'endroit où tu t'es arrêté.
-- Épisodes enregistrés et suivi de l'écoute.
+- Podcasts tab with Spotify's picks: shows to try, episodes to try, video podcasts and themed selections.
+- Dedicated player: playback speed (including default speed), 15-second skip, resume where you stopped.
+- Saved episodes and listening progress.
 
-### Bibliothèque et playlists
+### Library and playlists
 
-- Ta bibliothèque Spotify : titres aimés, albums, artistes, playlists et podcasts enregistrés.
-- Création et modification de playlists : nom, description, image, ordre des titres, visibilité, collaboration.
-- Profil, artistes suivis, titres les plus écoutés et historique d'écoute récent.
+- Your Spotify library: liked songs, albums, artists, playlists and saved podcasts.
+- Create and edit playlists: name, description, cover, track order, visibility, collaboration.
+- Profile, followed artists, top tracks and recent listening history.
 
-### Confort d'écoute
+### Listening comfort
 
-- Paroles synchronisées, traduction et crédits.
-- Canvas et clips musicaux sur l'écran de lecture.
-- Fichiers locaux : lecture de ta musique sur le téléphone et ajout d'un fichier par lien direct.
-- Minuteur de sommeil, vitesse des podcasts par défaut, égaliseur visuel et thèmes.
-- Commandes multimédias Android, Spotify Connect, Jam et Android Auto.
-- Réglages d'accessibilité : disposition de l'accueil (2 ou 3 colonnes, liste compacte), taille de la barre du bas, taille du texte.
+- Synchronized lyrics, translation and credits.
+- Canvas and music videos on the now-playing screen.
+- Local files: play the music on your phone and add a file from a direct link.
+- Sleep timer, default podcast speed, visual equalizer and themes.
+- Android media controls, Spotify Connect, Jam and Android Auto.
+- Accessibility settings: home layout (2 or 3 columns, compact list), bottom bar size, text size.
 
-### Mises à jour
+### Updates
 
-Onde vérifie les nouvelles versions au lancement (désactivable dans Réglages → Application) et à la demande via « Vérifier les mises à jour ». Quand une version plus récente est disponible, l'application propose de la télécharger et de l'installer. Il faut autoriser l'installation d'applications inconnues pour Onde la première fois.
+Onde checks for new versions at launch (can be turned off in Settings → App) and on demand via "Check for updates". When a newer version is available, the app offers to download and install it. You must allow "Install unknown apps" for Onde the first time.
 
-## Compte Spotify
+## Spotify account
 
-Onde utilise ton compte Spotify et le lecteur Web officiel de Spotify. Spotify reste le service qui authentifie le compte et lit les contenus. Certaines fonctions dépendent de ton compte et de la disponibilité côté Spotify.
+Onde uses your Spotify account and Spotify's official Web Player. Spotify remains the service that signs you in and streams content. Some features depend on your account and on what Spotify makes available.
 
-## Licence
+## License
 
-GNU General Public License v3.0 — voir [LICENSE](LICENSE).
+GNU General Public License v3.0 — see [LICENSE](LICENSE).
