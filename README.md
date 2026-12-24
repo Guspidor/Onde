@@ -48,6 +48,14 @@ Onde checks for new versions at launch (can be turned off in Settings → App) a
 
 Onde uses your Spotify account and Spotify's official Web Player. Spotify remains the service that signs you in and streams content. Some features depend on your account and on what Spotify makes available.
 
+## Disclaimer
+
+Onde is an independent, unofficial app. It is not affiliated with, endorsed by or sponsored by Spotify.
+
+Onde does not host or distribute any music, podcast or other content. Playback uses your own Spotify account and Spotify's official Web Player. Spotify's terms of service and your subscription decide what you can play. Use Onde only with an account and content you are allowed to use.
+
+Onde is provided "as is", without warranty. The authors are not liable for misuse or for changes Spotify makes to its service.
+
 ## License
 
 GNU General Public License v3.0 — see [LICENSE](LICENSE).
